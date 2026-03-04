@@ -1,15 +1,15 @@
 import express from "express";
-import { Cliente } from "/models/Clientes.js";
+import { Cliente } from "./models/Clientes.js";
 const app = express();
 const port = 3000;
 app.use(express.json())
 
 // Rota de criação
-app.post('/cadastro', function (req, res) {
+app.post('/cadastrar', function (req, res) {
     const { nome, telefone, status } = req.body
     // validar
     if (!nome || !telefone || !status) {
-        return res.status(400).json({ erro: "preencha os campos corretamente," })
+        return res.status(400).json({ erro: "Preencha os campos corretamente" })
     }
 
     Cliente.create({ nome, telefone, status }).then((cliente) => {

@@ -8,7 +8,7 @@ export const Cliente = sequelize.define("clientes", {
         allowNull: false,
     },
     telefone: {
-        type: DataTypes.CHAR,
+        type: DataTypes.DOUBLE,
         allowNull: false,
     },
     status: {

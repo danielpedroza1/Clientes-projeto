@@ -12,6 +12,6 @@ sequelize
 })
 
 .catch(function(error){
-    console.log("Erro ao conectar banco: "+error);
+    console.log("Erro ao conectar banco: " + error);
     
 })
